@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Xinaan | Tecnología, consultoría y software para PyMEs</title>
+  <meta name="description" content="Xinaan ayuda a las PyMEs a organizar información, mejorar procesos, automatizar tareas y desarrollar soluciones tecnológicas a la medida.">
+  <meta name="theme-color" content="#071E3D">
+  <meta property="og:title" content="Xinaan | Claridad para decidir, herramientas para crecer">
+  <meta property="og:description" content="Tecnología, consultoría y software para PyMEs en Guadalajara y toda la República Mexicana.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/xinaan-logo.png">
+  <link rel="icon" href="assets/images/xinaan-profile.png">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        const saved = localStorage.getItem("xinaan-theme");
+        const dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme = saved || (dark ? "dark" : "light");
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="living-mark" aria-hidden="true">
+      <span class="living-ring"></span>
+      <span class="living-line living-line-a"></span>
+      <span class="living-line living-line-b"></span>
+      <span class="living-line living-line-c"></span>
+      <span class="living-dot living-dot-a"></span>
+      <span class="living-dot living-dot-b"></span>
+      <span class="living-dot living-dot-c"></span>
+    </div>
+  </div>
+
+  <header class="site-header" id="inicio">
+    <div class="container nav-shell">
+      <a class="brand" href="#inicio" aria-label="Xinaan, ir al inicio">
+        <img src="assets/images/xinaan-logo.png" alt="Logotipo de Xinaan">
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegación principal">
+        <a href="#soluciones">Soluciones</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Cambiar modo de color" aria-pressed="false">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+        </button>
+        <a class="button button-primary nav-cta" data-track="cta-diagnostico-nav" href="https://wa.me/523316996218?text=Hola%2C%20conoc%C3%AD%20Xinaan%20por%20su%20p%C3%A1gina%20web.%20Me%20gustar%C3%ADa%20solicitar%20un%20diagn%C3%B3stico." target="_blank" rel="noopener">Solicitar diagnóstico</a>
+        <button class="icon-button menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobileMenu" aria-label="Navegación móvil" hidden>
+      <a href="#soluciones">Soluciones</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+      <a class="button button-primary" href="https://wa.me/523316996218?text=Hola%2C%20conoc%C3%AD%20Xinaan%20por%20su%20p%C3%A1gina%20web.%20Me%20gustar%C3%ADa%20solicitar%20un%20diagn%C3%B3stico." target="_blank" rel="noopener">Solicitar diagnóstico</a>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Tecnología, consultoría y software para PyMEs</p>
+          <h1>Claridad para decidir, herramientas para crecer.</h1>
+          <p class="lead">
+            En Xinaan ayudamos a pequeñas y medianas empresas a organizar su información,
+            mejorar sus procesos y utilizar tecnología práctica para controlar su operación,
+            atender mejor a sus clientes y crecer con mayor claridad.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary button-large" data-track="whatsapp-hero" href="https://wa.me/523316996218?text=Hola%2C%20conoc%C3%AD%20Xinaan%20por%20su%20p%C3%A1gina%20web.%20Me%20gustar%C3%ADa%20explicarles%20una%20necesidad%20de%20mi%20negocio." target="_blank" rel="noopener">
+              Cuéntanos qué necesitas resolver
+            </a>
+            <a class="button button-secondary button-large" href="#servicios">Conocer nuestros servicios</a>
+          </div>
+          <p class="coverage">Atención en Guadalajara y soluciones a distancia para toda la República Mexicana.</p>
+        </div>
+
+        <div class="hero-visual reveal" aria-label="Representación de un tablero tecnológico para negocios">
+          <div class="dashboard-device">
+            <div class="device-toolbar">
+              <span></span><span></span><span></span>
+              <strong>Panel Xinaan</strong>
+            </div>
+            <div class="dashboard-grid">
+              <article class="metric">
+                <span>Ventas</span>
+                <strong>$125,480</strong>
+                <small>+12.4%</small>
+              </article>
+              <article class="metric">
+                <span>Gastos</span>
+                <strong>$82,140</strong>
+                <small>-4.1%</small>
+              </article>
+              <article class="metric">
+                <span>Utilidad</span>
+                <strong>$43,340</strong>
+                <small>+8.7%</small>
+              </article>
+              <div class="chart-card">
+                <span class="chart-label">Evolución mensual</span>
+                <svg viewBox="0 0 420 150" role="img" aria-label="Gráfica ascendente de ejemplo">
+                  <polyline points="8,125 64,112 118,116 175,83 232,91 292,54 350,62 412,28"></polyline>
+                </svg>
+              </div>
+              <div class="donut-card">
+                <div class="donut" aria-hidden="true"></div>
+                <span>Distribución operativa</span>
+              </div>
+            </div>
+          </div>
+          <div class="phone-device">
+            <span>Clientes</span>
+            <strong>128</strong>
+            <div class="mini-bars" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="problemas">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Problemas que resolvemos</p>
+          <h2>¿Tu negocio creció, pero sus controles no crecieron al mismo ritmo?</h2>
+          <p>Muchos negocios operan con información dispersa, tareas manuales y herramientas que ya no responden a sus necesidades. Convertimos ese desorden en procesos comprensibles y soluciones útiles.</p>
+        </div>
+        <div class="problem-grid">
+          <article class="problem-card reveal"><span class="icon">⠿</span><h3>Información dispersa</h3><p>Datos repartidos entre libretas, chats, archivos y personas.</p></article>
+          <article class="problem-card reveal"><span class="icon">↗</span><h3>Falta de control</h3><p>Poca claridad sobre ventas, gastos, utilidad y resultados.</p></article>
+          <article class="problem-card reveal"><span class="icon">⚙</span><h3>Procesos manuales</h3><p>Tareas repetitivas que consumen tiempo y generan errores.</p></article>
+          <article class="problem-card reveal"><span class="icon">◎</span><h3>Poca presencia digital</h3><p>Dificultad para presentar el negocio y generar contactos.</p></article>
+          <article class="problem-card reveal"><span class="icon">◉</span><h3>Seguimiento deficiente</h3><p>Prospectos, clientes y solicitudes sin una ruta clara.</p></article>
+          <article class="problem-card reveal"><span class="icon">▤</span><h3>Falta de indicadores</h3><p>Información acumulada que no ayuda a tomar decisiones.</p></article>
+          <article class="problem-card reveal"><span class="icon">&lt;/&gt;</span><h3>Necesidad de un sistema propio</h3><p>Procesos que ya no caben en una herramienta genérica.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="servicios">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Servicios</p>
+          <h2>Soluciones para cada etapa de crecimiento</h2>
+          <p>Comenzamos con lo necesario y ampliamos el alcance únicamente cuando aporta valor a la operación.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">⌕</div>
+            <p class="service-price">Desde $950 MXN</p>
+            <h3>Diagnóstico Xinaan</h3>
+            <p>Analizamos tu operación, identificamos problemas prioritarios y definimos qué conviene resolver primero.</p>
+            <a class="text-link service-cta" data-service="Diagnóstico Xinaan" href="#">Solicitar diagnóstico <span>→</span></a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">▥</div>
+            <p class="service-price">Desde $3,500 MXN</p>
+            <h3>Herramientas de gestión</h3>
+            <p>Diseñamos controles, tableros y herramientas para organizar ventas, gastos, clientes, inventarios e indicadores.</p>
+            <a class="text-link service-cta" data-service="Herramientas de gestión" href="#">Mejorar mi control <span>→</span></a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">▱</div>
+            <p class="service-price">Desde $4,900 MXN</p>
+            <h3>Landing esencial</h3>
+            <p>Creamos una página enfocada en presentar tu negocio, generar confianza y facilitar el primer contacto.</p>
+            <a class="text-link service-cta" data-service="Landing esencial" href="#">Necesito presencia digital <span>→</span></a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">▦</div>
+            <p class="service-price">Desde $7,900 MXN</p>
+            <h3>Sitio web comercial</h3>
+            <p>Organizamos tus servicios e información en un sitio de varias secciones orientado a generar consultas.</p>
+            <a class="text-link service-cta" data-service="Sitio web comercial" href="#">Cotizar sitio web <span>→</span></a>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon">⟳</div>
+            <p class="service-price">Desde $12,900 MXN</p>
+            <h3>Sitio web y automatización</h3>
+            <p>Conectamos tu sitio con formularios, registros, avisos y flujos que reducen trabajo manual.</p>
+            <a class="text-link service-cta" data-service="Sitio web y automatización" href="#">Automatizar mi proceso <span>→</span></a>
+          </article>
+
+          <article class="service-card service-featured reveal">
+            <span class="service-badge">Desarrollo personalizado</span>
+            <div class="service-icon">&lt;/&gt;</div>
+            <p class="service-price">Inversión según diagnóstico y alcance</p>
+            <h3>Software empresarial a la medida</h3>
+            <p>Diseñamos sistemas exclusivos con módulos, usuarios, reglas, datos, integraciones e indicadores propios.</p>
+            <a class="text-link service-cta" data-service="Software empresarial a la medida" href="#">Cuéntanos qué sistema necesitas <span>→</span></a>
+          </article>
+        </div>
+        <p class="pricing-note">Los precios mostrados son referencias iniciales. El alcance final se define después de conocer las necesidades del negocio.</p>
+      </div>
+    </section>
+
+    <section class="section solutions-section" id="soluciones">
+      <div class="container">
+        <div class="section-heading section-heading-light reveal">
+          <p class="eyebrow">Soluciones adaptadas</p>
+          <h2>La solución correcta depende de cómo funciona tu negocio</h2>
+          <p>No todos los negocios funcionan de la misma manera. Analizamos tus procesos, información y objetivos para recomendar una solución proporcional a lo que realmente necesitas.</p>
+        </div>
+        <div class="solution-paths">
+          <article class="solution-node reveal"><span>01</span><h3>Solución puntual</h3><p>Una herramienta clara para resolver una necesidad concreta.</p></article>
+          <article class="solution-node reveal"><span>02</span><h3>Solución integrada</h3><p>Varias herramientas y procesos conectados dentro de una operación.</p></article>
+          <article class="solution-node reveal"><span>03</span><h3>Desarrollo personalizado</h3><p>Un sistema construido alrededor de reglas, usuarios y forma de trabajo.</p></article>
+        </div>
+        <div class="center">
+          <a class="button button-primary button-large" data-track="whatsapp-solucion" href="https://wa.me/523316996218?text=Hola%2C%20quiero%20encontrar%20la%20soluci%C3%B3n%20adecuada%20para%20mi%20negocio." target="_blank" rel="noopener">Encontrar la solución adecuada</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="proceso">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Nuestro proceso</p>
+          <h2>Del problema a una solución que tu equipo pueda usar</h2>
+        </div>
+        <ol class="process-list">
+          <li class="process-step reveal"><span>1</span><div><h3>Escuchamos y diagnosticamos</h3><p>Conocemos el negocio, el problema, sus consecuencias y el resultado esperado.</p></div></li>
+          <li class="process-step reveal"><span>2</span><div><h3>Definimos alcance y propuesta</h3><p>Presentamos entregables, tiempos, responsabilidades, inversión y límites.</p></div></li>
+          <li class="process-step reveal"><span>3</span><div><h3>Diseñamos y desarrollamos</h3><p>Construimos por etapas, con revisiones y validaciones previamente acordadas.</p></div></li>
+          <li class="process-step reveal"><span>4</span><div><h3>Implementamos y capacitamos</h3><p>Entregamos, probamos y enseñamos a tu equipo cómo aprovechar la solución.</p></div></li>
+          <li class="process-step reveal"><span>5</span><div><h3>Medimos y acompañamos</h3><p>Revisamos el funcionamiento inicial y definimos soporte o nuevas etapas.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="beneficios">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Beneficios</p>
+          <h2>Tecnología práctica que mejora la operación</h2>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit reveal"><span>◎</span><h3>Más claridad operativa</h3><p>Información comprensible para saber qué ocurre y actuar con enfoque.</p></article>
+          <article class="benefit reveal"><span>✓</span><h3>Mejor control</h3><p>Seguimiento de ventas, gastos, clientes, inventarios y actividades.</p></article>
+          <article class="benefit reveal"><span>◷</span><h3>Menos trabajo manual</h3><p>Reducción de tareas repetitivas, duplicidad y errores evitables.</p></article>
+          <article class="benefit reveal"><span>▥</span><h3>Decisiones con información</h3><p>Indicadores útiles en lugar de datos acumulados sin interpretación.</p></article>
+          <article class="benefit reveal"><span>↗</span><h3>Capacidad de crecimiento</h3><p>Herramientas preparadas para evolucionar con el negocio.</p></article>
+          <article class="benefit reveal"><span>◇</span><h3>Acompañamiento cercano</h3><p>Tecnología explicada con claridad y sin lenguaje innecesariamente técnico.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="nosotros">
+      <div class="container trust-grid">
+        <div class="section-heading align-left reveal">
+          <p class="eyebrow">Por qué Xinaan</p>
+          <h2>Tecnología comprensible, alcance claro y soluciones con propósito</h2>
+          <p>La tecnología no debe complicar la operación. Debe hacer visible lo importante y facilitar mejores decisiones.</p>
+        </div>
+        <ul class="commitment-list reveal">
+          <li>Primero entendemos el problema.</li>
+          <li>Definimos el alcance antes de desarrollar.</li>
+          <li>No agregamos funciones sin una razón operativa.</li>
+          <li>Trabajamos por etapas verificables.</li>
+          <li>Explicamos la solución sin lenguaje técnico innecesario.</li>
+          <li>Diferenciamos con claridad qué está incluido y qué se cotiza aparte.</li>
+          <li>No prometemos resultados financieros que no podamos demostrar.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="preguntas">
+      <div class="container faq-shell">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Preguntas frecuentes</p>
+          <h2>Lo que necesitas saber antes de comenzar</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal"><summary>¿Trabajan únicamente en Guadalajara?</summary><p>Atendemos presencialmente en Guadalajara y su zona metropolitana. También trabajamos a distancia con empresas del resto de la República Mexicana.</p></details>
+          <details class="faq-item reveal"><summary>¿Todos los servicios tienen un precio fijo?</summary><p>No. Algunos servicios tienen un alcance inicial y precio desde. Los proyectos personalizados se cotizan después de conocer requerimientos, complejidad y tiempos.</p></details>
+          <details class="faq-item reveal"><summary>¿El diagnóstico obliga a contratar otro servicio?</summary><p>No. Su finalidad es identificar necesidades y ayudarte a definir el siguiente paso con mayor claridad.</p></details>
+          <details class="faq-item reveal"><summary>¿Trabajan con Excel y Google Sheets?</summary><p>Sí. Elegimos la tecnología según la necesidad, presupuesto y etapa del negocio. Algunos casos se resuelven con una hoja bien diseñada; otros requieren automatización o software propio.</p></details>
+          <details class="faq-item reveal"><summary>¿Pueden desarrollar un sistema exclusivo?</summary><p>Sí, cuando se requieren módulos, usuarios, procesos o integraciones que una herramienta estándar no puede resolver adecuadamente.</p></details>
+          <details class="faq-item reveal"><summary>¿Incluyen dominio, hosting o licencias?</summary><p>Depende del servicio. Los costos externos se muestran separados para distinguir lo que se paga a Xinaan y lo que corresponde a terceros.</p></details>
+          <details class="faq-item reveal"><summary>¿Ofrecen mantenimiento?</summary><p>Sí, cuando el proyecto lo requiere. El soporte y mantenimiento se definen por alcance, periodo y nivel de atención.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contacto">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal">
+          <p class="eyebrow">Contacto</p>
+          <h2>Cuéntanos qué necesitas mejorar</h2>
+          <p>Completa la información esencial y prepararemos un mensaje ordenado para iniciar la conversación por WhatsApp.</p>
+          <div class="contact-data">
+            <a href="tel:+523316996218">WhatsApp: 33 1699 6218</a>
+            <a href="mailto:xinaan.mx@gmail.com">xinaan.mx@gmail.com</a>
+            <span>Guadalajara, Jalisco, México</span>
+            <span>Atención remota en toda la República Mexicana</span>
+          </div>
+        </div>
+
+        <form class="lead-form reveal" id="leadForm" novalidate>
+          <div class="form-grid">
+            <label>Nombre<input type="text" name="nombre" autocomplete="name" required></label>
+            <label>Empresa o negocio<input type="text" name="empresa" autocomplete="organization" required></label>
+            <label>Giro<input type="text" name="giro" required></label>
+            <label>Ciudad<input type="text" name="ciudad" autocomplete="address-level2" required></label>
+            <label>WhatsApp<input type="tel" name="whatsapp" autocomplete="tel" required></label>
+            <label>Correo<input type="email" name="correo" autocomplete="email"></label>
+            <label class="full">Servicio de interés
+              <select name="servicio" required>
+                <option value="">Selecciona una opción</option>
+                <option>Diagnóstico Xinaan</option>
+                <option>Herramientas de gestión</option>
+                <option>Landing esencial</option>
+                <option>Sitio web comercial</option>
+                <option>Sitio web y automatización</option>
+                <option>Software empresarial a la medida</option>
+                <option>No estoy seguro; necesito orientación</option>
+              </select>
+            </label>
+            <label class="full">¿Qué necesitas mejorar?<textarea name="necesidad" rows="4" required></textarea></label>
+            <label class="full">¿Cómo realizas actualmente ese proceso?<textarea name="procesoActual" rows="3"></textarea></label>
+            <label class="full">¿Cuándo te gustaría comenzar?<input type="text" name="inicio" placeholder="Ejemplo: este mes, en 30 días, aún no lo sé"></label>
+          </div>
+          <label class="checkbox-row">
+            <input type="checkbox" name="privacidad" required>
+            <span>Acepto el <button type="button" class="link-button" id="privacyOpen">aviso de privacidad preliminar</button>.</span>
+          </label>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <button class="button button-primary button-large full-button" type="submit">Enviar solicitud por WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-agave" aria-hidden="true"></div>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/images/xinaan-logo.png" alt="Xinaan">
+        <p>Tecnología y consultoría para PyMEs.<br>Clara dirección. Mejores decisiones. Crecimiento real.</p>
+      </div>
+      <div>
+        <h2>Contacto</h2>
+        <a href="https://wa.me/523316996218" target="_blank" rel="noopener">33 1699 6218</a>
+        <a href="mailto:xinaan.mx@gmail.com">xinaan.mx@gmail.com</a>
+      </div>
+      <div>
+        <h2>Cobertura</h2>
+        <p>Guadalajara, Jalisco, México</p>
+        <p>Atención remota nacional</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear"></span> Xinaan. Todos los derechos reservados.</p>
+      <button class="link-button light-link" type="button" id="privacyFooter">Aviso de privacidad</button>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" data-track="whatsapp-floating" href="https://wa.me/523316996218?text=Hola%2C%20conoc%C3%AD%20Xinaan%20por%20su%20p%C3%A1gina%20web." target="_blank" rel="noopener" aria-label="Escribir a Xinaan por WhatsApp">
+    <span aria-hidden="true">✆</span>
+  </a>
+
+  <dialog class="privacy-dialog" id="privacyDialog" aria-labelledby="privacyTitle">
+    <div class="dialog-content">
+      <button class="dialog-close" id="privacyClose" type="button" aria-label="Cerrar">×</button>
+      <h2 id="privacyTitle">Aviso de privacidad preliminar</h2>
+      <p>Los datos escritos en este formulario se utilizan únicamente para preparar el mensaje que se enviará por WhatsApp. Esta versión de la página no almacena la información en una base de datos.</p>
+      <p>Antes de una publicación comercial definitiva, Xinaan deberá sustituir este texto por un aviso de privacidad revisado conforme a sus responsabilidades legales y al tratamiento real de datos.</p>
+      <button class="button button-primary" id="privacyAccept" type="button">Entendido</button>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

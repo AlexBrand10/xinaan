@@ -269,11 +269,26 @@ a {
 
 .mobile-nav {
   position: fixed;
-  inset: var(--header-height) 0 0 0;
+  top: var(--header-height);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: calc(100vh - var(--header-height));
+  height: calc(100dvh - var(--header-height));
   background: var(--surface);
-  padding: 28px 22px;
+  padding: 22px 22px calc(24px + env(safe-area-inset-bottom));
   z-index: 999;
   overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.mobile-nav[hidden] {
+  display: none !important;
+}
+
+.mobile-nav:not([hidden]) {
+  display: block;
 }
 
 .mobile-nav a:not(.button) {

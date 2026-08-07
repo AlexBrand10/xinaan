@@ -1,27 +1,39 @@
-# Xinaan · cierre técnico en Vercel
+# Entrega Xinaan · corrección de menú móvil
 
-Este paquete contiene la versión pública validada el 7 de agosto de 2026, más ajustes de SEO y seguridad. No rediseña la página ni cambia la oferta, los datos de contacto o los criterios comerciales aprobados.
+## Objetivo
 
-## Qué debe hacer Brandon
+Corregir exclusivamente el menú móvil en Android y iPhone. El menú ahora vive fuera del `header` y ocupa el viewport disponible debajo del encabezado.
 
-1. Guardar una copia de la carpeta actual del proyecto.
-2. Copiar **todo el contenido de esta carpeta** a la raíz del proyecto Xinaan y aceptar el reemplazo de `index.html`, `styles.css`, `script.js` y `assets/`.
-3. Confirmar que `vercel.json`, `robots.txt` y `sitemap.xml` queden en la misma carpeta raíz que `index.html`.
-4. Hacer el despliegue de producción en Vercel con la configuración de proyecto para sitio estático, sin comando de build y con la raíz del proyecto como directorio de salida.
-5. Abrir la URL de producción en una ventana privada y completar la lista `CHECKLIST_POST_DESPLIEGUE.md`.
-6. Enviar a Antonio la URL y una captura de cada punto marcado como correcto. Si algún punto falla, no declarar lista la difusión.
+No modificar hero, textos, estilos generales, modo claro/oscuro, WhatsApp, formulario, aviso de privacidad, SEO, imágenes ni configuración de seguridad.
 
-## Cambios incluidos
+## Reemplazo recomendado
 
-- URL canónica y metadatos Open Graph/Twitter con direcciones absolutas.
-- `robots.txt` y `sitemap.xml`.
-- Encabezados de seguridad y caché en `vercel.json`.
-- Copia completa de los archivos y recursos que ya estaban funcionando en producción.
+1. Descarga o respalda la versión actual del repositorio antes de hacer cambios.
+2. Descomprime este ZIP.
+3. Copia **todo el contenido interior** de esta carpeta a la raíz del proyecto Xinaan.
+4. Acepta reemplazar los archivos que ya existan.
+5. Confirma que la estructura final conserve exactamente:
 
-## Límite legal deliberado
+   - `index.html`
+   - `styles.css`
+   - `script.js`
+   - `robots.txt`
+   - `sitemap.xml`
+   - `vercel.json`
+   - `assets/images/xinaan-logo.png`
+   - `assets/images/xinaan-profile.png`
 
-El aviso de privacidad continúa identificado como **preliminar**. No debe renombrarse como definitivo ni eliminarse hasta que Xinaan apruebe una versión legal acorde con el tratamiento real de datos. El formulario actual no envía información a una base de datos; prepara un mensaje que el usuario revisa y envía por WhatsApp.
+6. No copies la carpeta contenedora como una subcarpeta del proyecto. Los archivos deben quedar en la raíz, junto al `index.html`.
+7. Haz commit y push con un mensaje equivalente a: `fix: corregir menu movil Android y iPhone`.
+8. Espera a que Vercel termine el despliegue y marque estado exitoso.
+9. Ejecuta el archivo `CHECKLIST_POST_DEPLOY.md` en un Android y un iPhone reales.
 
-## Nota sobre dominio
+## Cambio técnico aplicado
 
-Las etiquetas SEO apuntan a `https://xinaan.vercel.app/`. Cuando exista un dominio propio, cambiar en `index.html`, `robots.txt` y `sitemap.xml` las direcciones absolutas antes del siguiente despliegue.
+- `index.html`: el bloque `<nav id="mobileMenu">` se movió inmediatamente después de `</header>`.
+- `styles.css`: el menú usa una capa fija desde el final del encabezado hasta el borde inferior, con respaldo `100vh`, altura dinámica `100dvh`, scroll interno, control de overscroll y espacio seguro inferior para iPhone.
+- `script.js`: se conserva completo y sin cambios funcionales.
+
+## Criterio de reversión
+
+Si el deploy altera cualquier parte distinta del menú móvil, revierte al respaldo previo y revisa que se hayan reemplazado los archivos de esta entrega sin mezclarlos con una versión anterior.
